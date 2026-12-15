@@ -1,0 +1,14 @@
+{
+  "scoring_receipt_sha256": "7d192fbc5c93c3252b6437058895a0a5cc8c284c1b47d731f03eb4271889f038",
+  "protocol_version": "paper_h_v1.0",
+  "verified_pre_scoring_lock_sha256": "e82fc85322871c26c5783868a6c36be8b6559eb60fd34b5476bf39579a8833c1",
+  "n_cell_evaluations": 6254,
+  "n_task_summary_rows": 2438,
+  "score_file_sha256": {
+    "cell_metrics.csv.gz": "ab9f0881210302e2ce82f7e9a051cda0b91c06877161951e31db4b0a9dc147a9",
+    "task_summary_metrics.csv": "138b6f57ab6af230b5a94e4c42a6a15008cfecbfdd41cda7b46c445c4089c0fe",
+    "stage1_shift_and_gate_diagnostics.csv": "cd45303dde44e038fd05acd06ee231a3913701743c0fe879b2f5746d767d4558",
+    "bootstrap_contrasts_and_holm.json": "baa339d00ac27c9617de7af03715c7814f9a4e9167338ba6255aca4f27e51815"
+  },
+  "elapsed_seconds": 1.701
+}

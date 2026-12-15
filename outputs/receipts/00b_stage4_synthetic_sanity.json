@@ -1,0 +1,62 @@
+{
+  "n_trials_per_scenario": 40,
+  "note": "Stage 4 synthetic sanity evidence ONLY.",
+  "sanity_assertions": {
+    "s1_sure_cuts_plain_bias_harm_under_zero_shift": true,
+    "s2_orth_gate_activates_and_recovers_offset": true,
+    "s3_orth_gate_vetoes_dipls_concentration_shift_trap": true
+  },
+  "scenarios": {
+    "S1_zero_shift_no_harm": {
+      "harm_gt_2pct_rate": {
+        "H03_Always_diPLS_U": 0.25,
+        "H04_OrthGate_diPLS_U": 0.0,
+        "H05_PlainBias_d101_L3": 0.675,
+        "H06_PlainSBC_d101_L3": 0.95,
+        "H10_SURE_SafeGate_d101_L3": 0.15
+      },
+      "mean_rel_rmsep_pct": {
+        "H03_Always_diPLS_U": 0.487,
+        "H04_OrthGate_diPLS_U": 0.0,
+        "H05_PlainBias_d101_L3": 13.709,
+        "H06_PlainSBC_d101_L3": 262.371,
+        "H10_SURE_SafeGate_d101_L3": 4.643
+      },
+      "orth_gate_activation_rate": 0.0
+    },
+    "S2_orthogonal_instrument_shift": {
+      "harm_gt_2pct_rate": {
+        "H03_Always_diPLS_U": 0.5,
+        "H04_OrthGate_diPLS_U": 0.5,
+        "H05_PlainBias_d101_L3": 0.0,
+        "H06_PlainSBC_d101_L3": 0.075,
+        "H10_SURE_SafeGate_d101_L3": 0.0
+      },
+      "mean_rel_rmsep_pct": {
+        "H03_Always_diPLS_U": 1.525,
+        "H04_OrthGate_diPLS_U": 1.525,
+        "H05_PlainBias_d101_L3": -79.307,
+        "H06_PlainSBC_d101_L3": -55.3,
+        "H10_SURE_SafeGate_d101_L3": -75.584
+      },
+      "orth_gate_activation_rate": 1.0
+    },
+    "S3_pure_concentration_shift_dipls_trap": {
+      "harm_gt_2pct_rate": {
+        "H03_Always_diPLS_U": 0.475,
+        "H04_OrthGate_diPLS_U": 0.0,
+        "H05_PlainBias_d101_L3": 0.475,
+        "H06_PlainSBC_d101_L3": 0.825,
+        "H10_SURE_SafeGate_d101_L3": 0.225
+      },
+      "mean_rel_rmsep_pct": {
+        "H03_Always_diPLS_U": 2.818,
+        "H04_OrthGate_diPLS_U": 0.0,
+        "H05_PlainBias_d101_L3": 7.725,
+        "H06_PlainSBC_d101_L3": 85.357,
+        "H10_SURE_SafeGate_d101_L3": 2.516
+      },
+      "orth_gate_activation_rate": 0.0
+    }
+  }
+}

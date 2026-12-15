@@ -1,0 +1,24 @@
+{
+  "deterministic_mtime0_cell_gz_sha256": "77d9e09c808b9ff37ceb34f1d5caf4b820df85e067564227db0f5ad1ee9f2b1b",
+  "elapsed_sec": 3.237,
+  "figures_v2": {
+    "fig1_v2_skill_qualified_trajectories.pdf": "d7774c04cd5bd83308797caf11530b0fd704d55410efc99cc8e848bac11dabe0",
+    "fig1_v2_skill_qualified_trajectories.png": "9921b6c869c3055288354503e21e7420deecdd2bb8464375675baf3ee6d6898d"
+  },
+  "n_degenerate_targets": 16,
+  "n_primary_skill_qualified_r2ge025": 44,
+  "n_strict_uncalibrated_R2ge025": 20,
+  "n_total_tasks": 106,
+  "outputs": {
+    "bootstrap_contrasts_v2.json": "1b24e54eea7b3f8de2b24ea5ce6e9a9738dca669e44620d55c288b3e83634a6e",
+    "cell_metrics_v2.csv.gz": "77d9e09c808b9ff37ceb34f1d5caf4b820df85e067564227db0f5ad1ee9f2b1b",
+    "dipls_reference_validation_v2.json": "76e8170ea893609af979f8d97ab3a999d426fb1605399c49ba2444ded5aad353",
+    "scoring_v2_receipt.json": "2cda54157344a9e4fdce141cdeaa1d46cc648b027bf8fc4556fe9eb6516d13cc",
+    "stratum_gain_harm_summary_v2.csv": "179cc797543c53d48ce2b6189701ca7704e2776e48acb6f7a4679726bb337700",
+    "task_diagnostics_and_skill_flags_v2.csv": "cadc4b0557b32efbb0498b3fec3e572d42d57e15d75041bc98753a13136250cc",
+    "task_summary_metrics_v2.csv": "edfd013a26b94954b9a6bddac51b51b21888dc461bfeb23366bd879a91f41f34"
+  },
+  "script_sha256": "33c3ac57fad122e7acb043d9c443592ac4b81d64085a31e4fdb3cc2a81bbdf73",
+  "stage": "score_v2_postaudit_H_D2",
+  "verified_v1_pre_scoring_lock_sha256": "e82fc85322871c26c5783868a6c36be8b6559eb60fd34b5476bf39579a8833c1"
+}

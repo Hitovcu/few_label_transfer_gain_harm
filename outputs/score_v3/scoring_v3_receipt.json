@@ -1,0 +1,44 @@
+{
+  "deterministic_mtime0_cell_gz_sha256": "77d9e09c808b9ff37ceb34f1d5caf4b820df85e067564227db0f5ad1ee9f2b1b",
+  "elapsed_sec": 5.049,
+  "figures_v3": {
+    "fig1_v3_skill_qualified_trajectories.pdf": "0b593f81aebcaf01e6586e9cd1cd5674e66bd0a35d7df4e1b542e05cd9c0e8ad",
+    "fig1_v3_skill_qualified_trajectories.png": "252de80cf31779aebc199fbc7010d3b289395b5abee55cf1c3bdbf8d6a463049"
+  },
+  "n_degenerate_targets": 6,
+  "n_primary_skill_qualified_r2ge025": 52,
+  "n_strict_uncalibrated_R2ge025": 23,
+  "n_total_tasks": 106,
+  "outputs": {
+    "bootstrap_contrasts_v3.json": "c7b6b31634e158f94f1cdc6f298b75d6e7da424752060815e1b8d73078cb1901",
+    "cell_metrics_v3.csv.gz": "77d9e09c808b9ff37ceb34f1d5caf4b820df85e067564227db0f5ad1ee9f2b1b",
+    "dipls_reference_validation_v3.json": "748d80bea5ef62a5396150d776c3b56f00f5ee5a6348231ef14b142972c5baeb",
+    "stratum_gain_harm_summary_v3.csv": "9a3e8d97595f2c61aee81a74605245a4d9ebce04f234880bea1471703d17e0e1",
+    "task_diagnostics_and_skill_flags_v3.csv": "0c40688609f1865bccd5ad4d76f4e386e02e42ec8b9a0f6a92a9d58c6f162fe0",
+    "task_summary_metrics_v3.csv": "ec5296ed03cf315de93e049f8fa48b6695397f5b8fddb996973e9626b95bef5d"
+  },
+  "s1_family_counts": {
+    "F1_Corn_Instrument": 24,
+    "F2_Tablet_Shootout": 4,
+    "F3_UVVis_Solution": 7,
+    "F5_Cucurbit_Cultivar": 4,
+    "F6_LUCAS_Soil": 13
+  },
+  "s2_family_counts": {
+    "F1_Corn_Instrument": 6,
+    "F2_Tablet_Shootout": 2,
+    "F3_UVVis_Solution": 6,
+    "F6_LUCAS_Soil": 9
+  },
+  "s4_family_counts": {
+    "F1_Corn_Instrument": 24,
+    "F2_Tablet_Shootout": 6,
+    "F3_UVVis_Solution": 10,
+    "F4_Tomato_Metabolite": 30,
+    "F5_Cucurbit_Cultivar": 12,
+    "F6_LUCAS_Soil": 18
+  },
+  "script_sha256": "30d7a35d0dc7644356482501559b7a692e5f47455ba7993eb39f1472d65d373d",
+  "stage": "score_v3_postaudit_H_R11",
+  "verified_v1_pre_scoring_lock_sha256": "e82fc85322871c26c5783868a6c36be8b6559eb60fd34b5476bf39579a8833c1"
+}
